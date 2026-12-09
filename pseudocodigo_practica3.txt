@@ -1,0 +1,27 @@
+INICIO
+Crear archivo resumen_secuencias.txt
+PARA archivo en todos los .fasta 
+	entro en archivo
+	contar las cabeceras que empiezan por >
+	sec = contar secuencias
+	guardo $sec y $nombre_archivo >> resumen_secuencias.txt
+FIN PARA
+Mostrar "Analisis finalizado"
+FIN
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
